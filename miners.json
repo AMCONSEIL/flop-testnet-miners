@@ -740,6 +740,18 @@
       "maxDurationSeconds": 1200
     },
     {
+      "name": "antju15",
+      "operator": "ANTJU Inference",
+      "miner": "5GU5Gn6JvhETsVQCjVDqt2tuoTRHq5dNfBq3ZVchPgj6SCks",
+      "endpoint": "https://antju15.5-am.fr",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1.25,
+      "recommendedEscrowFlop": 1.25,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },    
+    {
       "name": "omoide-03",
       "operator": "OMOIDE33",
       "miner": "5EhxVhaCsuahFPKpXtGaMXUSidS1souYizohcRcuY7VPw8eQ",
